@@ -1,0 +1,1097 @@
+{
+  "daily": [
+    {
+      "date": "2025-07-23T00:00:00.000Z",
+      "followers": "283014",
+      "following": 916,
+      "media_count": 1084,
+      "engagement_rate": 0.56
+    },
+    {
+      "date": "2025-07-24T00:00:00.000Z",
+      "followers": "283041",
+      "following": 915,
+      "media_count": 1083,
+      "engagement_rate": 0.57
+    },
+    {
+      "date": "2025-07-25T00:00:00.000Z",
+      "followers": "283095",
+      "following": 915,
+      "media_count": 1084,
+      "engagement_rate": 0.56
+    },
+    {
+      "date": "2025-07-26T00:00:00.000Z",
+      "followers": "283155",
+      "following": 915,
+      "media_count": 1084,
+      "engagement_rate": 0.58
+    },
+    {
+      "date": "2025-07-27T00:00:00.000Z",
+      "followers": "283192",
+      "following": 915,
+      "media_count": 1085,
+      "engagement_rate": 0.55
+    },
+    {
+      "date": "2025-07-28T00:00:00.000Z",
+      "followers": "283267",
+      "following": 915,
+      "media_count": 1085,
+      "engagement_rate": 0.59
+    },
+    {
+      "date": "2025-07-29T00:00:00.000Z",
+      "followers": "283340",
+      "following": 915,
+      "media_count": 1086,
+      "engagement_rate": 0.59
+    },
+    {
+      "date": "2025-07-30T00:00:00.000Z",
+      "followers": "283403",
+      "following": 915,
+      "media_count": 1086,
+      "engagement_rate": 0.61
+    },
+    {
+      "date": "2025-07-31T00:00:00.000Z",
+      "followers": "283472",
+      "following": 915,
+      "media_count": 1086,
+      "engagement_rate": 0.62
+    },
+    {
+      "date": "2025-08-01T00:00:00.000Z",
+      "followers": "283525",
+      "following": 916,
+      "media_count": 1087,
+      "engagement_rate": 0.63
+    },
+    {
+      "date": "2025-08-02T00:00:00.000Z",
+      "followers": "283565",
+      "following": 916,
+      "media_count": 1087,
+      "engagement_rate": 0.64
+    },
+    {
+      "date": "2025-08-03T00:00:00.000Z",
+      "followers": "283611",
+      "following": 913,
+      "media_count": 1087,
+      "engagement_rate": 0.65
+    },
+    {
+      "date": "2025-08-04T00:00:00.000Z",
+      "followers": "283631",
+      "following": 912,
+      "media_count": 1087,
+      "engagement_rate": 0.66
+    },
+    {
+      "date": "2025-08-05T00:00:00.000Z",
+      "followers": "283660",
+      "following": 914,
+      "media_count": 1087,
+      "engagement_rate": 0.67
+    },
+    {
+      "date": "2025-08-06T00:00:00.000Z",
+      "followers": "283698",
+      "following": 915,
+      "media_count": 1088,
+      "engagement_rate": 0.66
+    },
+    {
+      "date": "2025-08-07T00:00:00.000Z",
+      "followers": "283735",
+      "following": 914,
+      "media_count": 1088,
+      "engagement_rate": 0.67
+    },
+    {
+      "date": "2025-08-08T00:00:00.000Z",
+      "followers": "283768",
+      "following": 915,
+      "media_count": 1089,
+      "engagement_rate": 0.57
+    },
+    {
+      "date": "2025-08-09T00:00:00.000Z",
+      "followers": "283814",
+      "following": 915,
+      "media_count": 1089,
+      "engagement_rate": 0.58
+    },
+    {
+      "date": "2025-08-10T00:00:00.000Z",
+      "followers": "283816",
+      "following": 915,
+      "media_count": 1089,
+      "engagement_rate": 0.58
+    },
+    {
+      "date": "2025-08-11T00:00:00.000Z",
+      "followers": "283847",
+      "following": 916,
+      "media_count": 1089,
+      "engagement_rate": 0.58
+    },
+    {
+      "date": "2025-08-12T00:00:00.000Z",
+      "followers": "283893",
+      "following": 916,
+      "media_count": 1090,
+      "engagement_rate": 0.55
+    },
+    {
+      "date": "2025-08-13T00:00:00.000Z",
+      "followers": "283915",
+      "following": 916,
+      "media_count": 1091,
+      "engagement_rate": 0.54
+    },
+    {
+      "date": "2025-08-14T00:00:00.000Z",
+      "followers": "283911",
+      "following": 915,
+      "media_count": 1091,
+      "engagement_rate": 0.55
+    },
+    {
+      "date": "2025-08-15T00:00:00.000Z",
+      "followers": "283942",
+      "following": 915,
+      "media_count": 1091,
+      "engagement_rate": 0.56
+    },
+    {
+      "date": "2025-08-16T00:00:00.000Z",
+      "followers": "283972",
+      "following": 916,
+      "media_count": 1092,
+      "engagement_rate": 0.57
+    },
+    {
+      "date": "2025-08-17T00:00:00.000Z",
+      "followers": "283984",
+      "following": 916,
+      "media_count": 1092,
+      "engagement_rate": 0.58
+    },
+    {
+      "date": "2025-08-18T00:00:00.000Z",
+      "followers": "284004",
+      "following": 916,
+      "media_count": 1094,
+      "engagement_rate": 0.41
+    },
+    {
+      "date": "2025-08-19T00:00:00.000Z",
+      "followers": "284016",
+      "following": 916,
+      "media_count": 1094,
+      "engagement_rate": 0.42
+    },
+    {
+      "date": "2025-08-20T00:00:00.000Z",
+      "followers": "284051",
+      "following": 916,
+      "media_count": 1096,
+      "engagement_rate": 0.42
+    },
+    {
+      "date": "2025-08-21T00:00:00.000Z",
+      "followers": "284097",
+      "following": 917,
+      "media_count": 1096,
+      "engagement_rate": 0.43
+    },
+    {
+      "date": "2025-08-22T00:00:00.000Z",
+      "followers": "284141",
+      "following": 916,
+      "media_count": 1096,
+      "engagement_rate": 0.45
+    }
+  ],
+  "monthly": {
+    "gained": {
+      "followers": [
+        {
+          "groupId": "followers",
+          "value": [1661904000000, 0]
+        },
+        {
+          "groupId": "followers",
+          "value": [1664496000000, 2740]
+        },
+        {
+          "groupId": "followers",
+          "value": [1667174400000, 1252]
+        },
+        {
+          "groupId": "followers",
+          "value": [1669766400000, 2074]
+        },
+        {
+          "groupId": "followers",
+          "value": [1672444800000, 1843]
+        },
+        {
+          "groupId": "followers",
+          "value": [1675123200000, 4171]
+        },
+        {
+          "groupId": "followers",
+          "value": [1677542400000, 2758]
+        },
+        {
+          "groupId": "followers",
+          "value": [1680220800000, 2858]
+        },
+        {
+          "groupId": "followers",
+          "value": [1682812800000, 4709]
+        },
+        {
+          "groupId": "followers",
+          "value": [1685491200000, 8370]
+        },
+        {
+          "groupId": "followers",
+          "value": [1688083200000, 6189]
+        },
+        {
+          "groupId": "followers",
+          "value": [1690761600000, 5174]
+        },
+        {
+          "groupId": "followers",
+          "value": [1693440000000, 4514]
+        },
+        {
+          "groupId": "followers",
+          "value": [1696032000000, 7102]
+        },
+        {
+          "groupId": "followers",
+          "value": [1698710400000, 5540]
+        },
+        {
+          "groupId": "followers",
+          "value": [1701302400000, 6027]
+        },
+        {
+          "groupId": "followers",
+          "value": [1703980800000, 2632]
+        },
+        {
+          "groupId": "followers",
+          "value": [1706659200000, 6143]
+        },
+        {
+          "groupId": "followers",
+          "value": [1709164800000, 4389]
+        },
+        {
+          "groupId": "followers",
+          "value": [1711843200000, 2786]
+        },
+        {
+          "groupId": "followers",
+          "value": [1714435200000, 2843]
+        },
+        {
+          "groupId": "followers",
+          "value": [1717113600000, 4833]
+        },
+        {
+          "groupId": "followers",
+          "value": [1719705600000, 6879]
+        },
+        {
+          "groupId": "followers",
+          "value": [1722384000000, 12142]
+        },
+        {
+          "groupId": "followers",
+          "value": [1725062400000, 9219]
+        },
+        {
+          "groupId": "followers",
+          "value": [1727654400000, 7585]
+        },
+        {
+          "groupId": "followers",
+          "value": [1730332800000, 4910]
+        },
+        {
+          "groupId": "followers",
+          "value": [1732924800000, 4342]
+        },
+        {
+          "groupId": "followers",
+          "value": [1735603200000, 2849]
+        },
+        {
+          "groupId": "followers",
+          "value": [1738281600000, 4396]
+        },
+        {
+          "groupId": "followers",
+          "value": [1740700800000, 3708]
+        },
+        {
+          "groupId": "followers",
+          "value": [1743379200000, 3531]
+        },
+        {
+          "groupId": "followers",
+          "value": [1745971200000, 2977]
+        },
+        {
+          "groupId": "followers",
+          "value": [1748649600000, 3591]
+        },
+        {
+          "groupId": "followers",
+          "value": [1751241600000, 2174]
+        },
+        {
+          "groupId": "followers",
+          "value": [1753920000000, 1715]
+        }
+      ],
+      "media_count": [
+        {
+          "groupId": "media_count",
+          "value": [1661904000000, 0]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1664496000000, 13]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1667174400000, -10]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1669766400000, 13]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1672444800000, 0]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1675123200000, -28]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1677542400000, -25]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1680220800000, -2]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1682812800000, 4]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1685491200000, 14]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1688083200000, 10]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1690761600000, 14]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1693440000000, 16]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1696032000000, 16]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1698710400000, 19]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1701302400000, 18]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1703980800000, 18]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1706659200000, 16]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1709164800000, 18]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1711843200000, 10]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1714435200000, 6]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1717113600000, 11]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1719705600000, 13]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1722384000000, 9]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1725062400000, 11]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1727654400000, 11]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1730332800000, 13]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1732924800000, 11]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1735603200000, 7]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1738281600000, 14]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1740700800000, 8]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1743379200000, 10]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1745971200000, 12]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1748649600000, 14]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1751241600000, 14]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1753920000000, 12]
+        }
+      ]
+    },
+    "total": {
+      "followers": [
+        {
+          "groupId": "followers",
+          "value": [1661904000000, 124507]
+        },
+        {
+          "groupId": "followers",
+          "value": [1664496000000, 127247]
+        },
+        {
+          "groupId": "followers",
+          "value": [1667174400000, 128499]
+        },
+        {
+          "groupId": "followers",
+          "value": [1669766400000, 130573]
+        },
+        {
+          "groupId": "followers",
+          "value": [1672444800000, 132416]
+        },
+        {
+          "groupId": "followers",
+          "value": [1675123200000, 136587]
+        },
+        {
+          "groupId": "followers",
+          "value": [1677542400000, 139345]
+        },
+        {
+          "groupId": "followers",
+          "value": [1680220800000, 142203]
+        },
+        {
+          "groupId": "followers",
+          "value": [1682812800000, 146912]
+        },
+        {
+          "groupId": "followers",
+          "value": [1685491200000, 155282]
+        },
+        {
+          "groupId": "followers",
+          "value": [1688083200000, 161471]
+        },
+        {
+          "groupId": "followers",
+          "value": [1690761600000, 166645]
+        },
+        {
+          "groupId": "followers",
+          "value": [1693440000000, 171159]
+        },
+        {
+          "groupId": "followers",
+          "value": [1696032000000, 178261]
+        },
+        {
+          "groupId": "followers",
+          "value": [1698710400000, 183801]
+        },
+        {
+          "groupId": "followers",
+          "value": [1701302400000, 189828]
+        },
+        {
+          "groupId": "followers",
+          "value": [1703980800000, 192460]
+        },
+        {
+          "groupId": "followers",
+          "value": [1706659200000, 198603]
+        },
+        {
+          "groupId": "followers",
+          "value": [1709164800000, 202992]
+        },
+        {
+          "groupId": "followers",
+          "value": [1711843200000, 205778]
+        },
+        {
+          "groupId": "followers",
+          "value": [1714435200000, 208621]
+        },
+        {
+          "groupId": "followers",
+          "value": [1717113600000, 213454]
+        },
+        {
+          "groupId": "followers",
+          "value": [1719705600000, 220333]
+        },
+        {
+          "groupId": "followers",
+          "value": [1722384000000, 232475]
+        },
+        {
+          "groupId": "followers",
+          "value": [1725062400000, 241694]
+        },
+        {
+          "groupId": "followers",
+          "value": [1727654400000, 249279]
+        },
+        {
+          "groupId": "followers",
+          "value": [1730332800000, 254189]
+        },
+        {
+          "groupId": "followers",
+          "value": [1732924800000, 258531]
+        },
+        {
+          "groupId": "followers",
+          "value": [1735603200000, 261380]
+        },
+        {
+          "groupId": "followers",
+          "value": [1738281600000, 265776]
+        },
+        {
+          "groupId": "followers",
+          "value": [1740700800000, 269484]
+        },
+        {
+          "groupId": "followers",
+          "value": [1743379200000, 273015]
+        },
+        {
+          "groupId": "followers",
+          "value": [1745971200000, 275992]
+        },
+        {
+          "groupId": "followers",
+          "value": [1748649600000, 279583]
+        },
+        {
+          "groupId": "followers",
+          "value": [1751241600000, 281757]
+        },
+        {
+          "groupId": "followers",
+          "value": [1753920000000, 283472]
+        }
+      ],
+      "media_count": [
+        {
+          "groupId": "media_count",
+          "value": [1661904000000, 776]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1664496000000, 789]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1667174400000, 779]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1669766400000, 792]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1672444800000, 792]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1675123200000, 764]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1677542400000, 739]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1680220800000, 737]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1682812800000, 741]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1685491200000, 755]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1688083200000, 765]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1690761600000, 779]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1693440000000, 795]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1696032000000, 811]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1698710400000, 830]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1701302400000, 848]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1703980800000, 866]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1706659200000, 882]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1709164800000, 900]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1711843200000, 910]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1714435200000, 916]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1717113600000, 927]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1719705600000, 940]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1722384000000, 949]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1725062400000, 960]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1727654400000, 971]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1730332800000, 984]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1732924800000, 995]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1735603200000, 1002]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1738281600000, 1016]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1740700800000, 1024]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1743379200000, 1034]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1745971200000, 1046]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1748649600000, 1060]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1751241600000, 1074]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1753920000000, 1086]
+        }
+      ]
+    },
+    "averages": {
+      "followers": [
+        {
+          "groupId": "followers",
+          "value": [1664496000000, 91.33333333333333]
+        },
+        {
+          "groupId": "followers",
+          "value": [1667174400000, 41.733333333333334]
+        },
+        {
+          "groupId": "followers",
+          "value": [1669766400000, 69.13333333333334]
+        },
+        {
+          "groupId": "followers",
+          "value": [1672444800000, 61.43333333333333]
+        },
+        {
+          "groupId": "followers",
+          "value": [1675123200000, 139.03333333333333]
+        },
+        {
+          "groupId": "followers",
+          "value": [1677542400000, 91.93333333333334]
+        },
+        {
+          "groupId": "followers",
+          "value": [1680220800000, 95.26666666666667]
+        },
+        {
+          "groupId": "followers",
+          "value": [1682812800000, 156.96666666666667]
+        },
+        {
+          "groupId": "followers",
+          "value": [1685491200000, 279]
+        },
+        {
+          "groupId": "followers",
+          "value": [1688083200000, 206.3]
+        },
+        {
+          "groupId": "followers",
+          "value": [1690761600000, 172.46666666666667]
+        },
+        {
+          "groupId": "followers",
+          "value": [1693440000000, 150.46666666666667]
+        },
+        {
+          "groupId": "followers",
+          "value": [1696032000000, 236.73333333333332]
+        },
+        {
+          "groupId": "followers",
+          "value": [1698710400000, 184.66666666666666]
+        },
+        {
+          "groupId": "followers",
+          "value": [1701302400000, 200.9]
+        },
+        {
+          "groupId": "followers",
+          "value": [1703980800000, 87.73333333333333]
+        },
+        {
+          "groupId": "followers",
+          "value": [1706659200000, 204.76666666666668]
+        },
+        {
+          "groupId": "followers",
+          "value": [1709164800000, 146.3]
+        },
+        {
+          "groupId": "followers",
+          "value": [1711843200000, 92.86666666666666]
+        },
+        {
+          "groupId": "followers",
+          "value": [1714435200000, 94.76666666666667]
+        },
+        {
+          "groupId": "followers",
+          "value": [1717113600000, 161.1]
+        },
+        {
+          "groupId": "followers",
+          "value": [1719705600000, 229.3]
+        },
+        {
+          "groupId": "followers",
+          "value": [1722384000000, 404.73333333333335]
+        },
+        {
+          "groupId": "followers",
+          "value": [1725062400000, 307.3]
+        },
+        {
+          "groupId": "followers",
+          "value": [1727654400000, 252.83333333333334]
+        },
+        {
+          "groupId": "followers",
+          "value": [1730332800000, 163.66666666666666]
+        },
+        {
+          "groupId": "followers",
+          "value": [1732924800000, 144.73333333333332]
+        },
+        {
+          "groupId": "followers",
+          "value": [1735603200000, 94.96666666666667]
+        },
+        {
+          "groupId": "followers",
+          "value": [1738281600000, 146.53333333333333]
+        },
+        {
+          "groupId": "followers",
+          "value": [1740700800000, 123.6]
+        },
+        {
+          "groupId": "followers",
+          "value": [1743379200000, 117.7]
+        },
+        {
+          "groupId": "followers",
+          "value": [1745971200000, 99.23333333333333]
+        },
+        {
+          "groupId": "followers",
+          "value": [1748649600000, 119.7]
+        },
+        {
+          "groupId": "followers",
+          "value": [1751241600000, 72.46666666666667]
+        },
+        {
+          "groupId": "followers",
+          "value": [1753920000000, 57.166666666666664]
+        }
+      ],
+      "media_count": [
+        {
+          "groupId": "media_count",
+          "value": [1664496000000, 0.43333333333333335]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1667174400000, -0.3333333333333333]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1669766400000, 0.43333333333333335]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1672444800000, 0]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1675123200000, -0.9333333333333333]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1677542400000, -0.8333333333333334]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1680220800000, -0.06666666666666667]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1682812800000, 0.13333333333333333]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1685491200000, 0.4666666666666667]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1688083200000, 0.3333333333333333]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1690761600000, 0.4666666666666667]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1693440000000, 0.5333333333333333]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1696032000000, 0.5333333333333333]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1698710400000, 0.6333333333333333]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1701302400000, 0.6]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1703980800000, 0.6]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1706659200000, 0.5333333333333333]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1709164800000, 0.6]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1711843200000, 0.3333333333333333]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1714435200000, 0.2]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1717113600000, 0.36666666666666664]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1719705600000, 0.43333333333333335]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1722384000000, 0.3]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1725062400000, 0.36666666666666664]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1727654400000, 0.36666666666666664]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1730332800000, 0.43333333333333335]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1732924800000, 0.36666666666666664]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1735603200000, 0.23333333333333334]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1738281600000, 0.4666666666666667]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1740700800000, 0.26666666666666666]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1743379200000, 0.3333333333333333]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1745971200000, 0.4]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1748649600000, 0.4666666666666667]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1751241600000, 0.4666666666666667]
+        },
+        {
+          "groupId": "media_count",
+          "value": [1753920000000, 0.4]
+        }
+      ]
+    }
+  }
+}
