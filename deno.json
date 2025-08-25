@@ -1,9 +1,15 @@
 {
   "tasks": {
-    "validate": "deno run --allow-read ./scripts/validate.ts"
+    "validate:account-stats": "deno run -A ./scripts/account-stats/validate.ts",
+    "scrape:account-stats": "deno run -A ./scripts/account-stats/scrape.ts"
   },
   "imports": {
     "@std/path": "jsr:@std/path@^1.1.2",
+    "bippy": "npm:bippy@^0.3.18",
+    "playwright": "npm:playwright@^1.55.0",
     "zod": "npm:zod@^4.1.0"
+  },
+  "compilerOptions": {
+    "lib": ["deno.window", "dom"]
   }
 }

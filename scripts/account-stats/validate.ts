@@ -85,7 +85,7 @@ const instagramDataSchema = z.object({
   ),
 });
 
-const dataFolder = path.join(Deno.cwd(), "data");
+const dataFolder = path.join(Deno.cwd(), "account-stats");
 const files = Array.from(Deno.readDirSync(dataFolder));
 
 const results = new Map<string, { success: boolean; error?: z.ZodError }>(
