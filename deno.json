@@ -6,6 +6,7 @@
   "imports": {
     "@std/path": "jsr:@std/path@^1.1.2",
     "bippy": "npm:bippy@^0.3.18",
+    "esbuild": "npm:esbuild@^0.25.9",
     "playwright": "npm:playwright@^1.55.0",
     "zod": "npm:zod@^4.1.0"
   },
